@@ -45,7 +45,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "dotenv"
 
-  gem "factory_bot", "~> 6.6"
+  gem "factory_bot", "~> 6.7"
   gem "faker"
   gem "factory_bot_rails"
 end
